@@ -1,0 +1,88 @@
+:root {
+  --color-lightest: #fff4e6;
+  --color-light: #ffe8cc;
+  --color-medium: #ffa94d;
+  --color-dark: #ff922b;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+body {
+  height: 100vh;
+  color: #495057;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+button {
+  background-color: #ff922b;
+  height: 40px;
+  width: 60px;
+  color: black;
+  margin-left: 20vh;
+  border-radius: 10px;
+  border: none;
+  font-weight: bold;
+  margin-bottom: 20px;
+  /* display: flex; */
+  /* text-align: center; */
+}
+.green {
+  color: green;
+}
+.red {
+  color: red;
+}
+.form-add-friend {
+  display: inline;
+}
+.form-split-bill {
+  color: black;
+}
+input {
+  height: 40px;
+  background-color: pink;
+  border-radius: 20px;
+  border: #ffe8cc;
+  display: flex;
+  width: 30vh;
+  text-align: center;
+}
+.bill {
+  font-size: 12px;
+  font-weight: bold;
+}
+.exp {
+  font-size: 12px;
+  font-weight: bold;
+}
+.exps {
+  font-size: 12px;
+  font-weight: bold;
+}
+.who {
+  font-size: 15px;
+  font-weight: bold;
+}
+.split {
+  display: flex;
+}
+.image {
+  height: 40px;
+  width: 40px;
+  border-radius: 100%;
+}
+.friend {
+  font-size: 12px;
+  font-weight: bold;
+}
